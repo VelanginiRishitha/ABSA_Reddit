@@ -1,0 +1,17 @@
+,0
+seed,42
+test_size,0.2
+tfidf_max_features,5000
+tfidf_ngram_range,"(1, 2)"
+tfidf_min_df,2
+tfidf_max_df,0.95
+max_words,15000
+max_sequence_length,120
+embedding_dim,128
+recurrent_units,96
+epochs,15
+batch_size,64
+validation_split,0.1
+context_window,8
+awff_numeric_features,"['aspect_proximity', 'sentiment_compound', 'sentiment_positive', 'sentiment_negative', 'sentiment_neutral', 'negation_count', 'context_length', 'context_position', 'aspect_token_length', 'reddit_word_count', 'reddit_char_count', 'reddit_exclamation_count', 'reddit_question_count', 'reddit_uppercase_ratio', 'reddit_repeated_char_count', 'reddit_emoticon_count', 'reddit_uppercase_word_count']"
+supervision,comment-level labels propagated to extracted aspect records; weak/distant supervision
